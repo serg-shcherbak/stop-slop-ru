@@ -1,0 +1,28 @@
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Internal research and working files
+backups/
+docs/
+references/
+runs/
+CHANGELOG.md
+repomix-output.txt
+*_audit.md
+pishi-sokr.*
+
+# Temporary files
+*.log
+*.tmp
+*.bak
