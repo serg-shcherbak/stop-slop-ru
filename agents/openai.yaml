@@ -3,4 +3,4 @@ interface:
   short_description: "Редактура русской прозы без выдуманных фактов"
   default_prompt: "Используй $stop-slop-ru, чтобы выполнить полную редактуру русского черновика: сохрани смысл, факты и регистр, убери шаблонность и не добавляй фактов, которых нет в исходнике."
 policy:
-  allow_implicit_invocation: true
+  allow_implicit_invocation: false
