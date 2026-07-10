@@ -15,7 +15,6 @@ __pycache__/
 # Internal research and working files
 backups/
 docs/
-references/
 runs/
 CHANGELOG.md
 repomix-output.txt
