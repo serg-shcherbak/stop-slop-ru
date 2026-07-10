@@ -1,27 +1,17 @@
-# macOS and editors
-.DS_Store
-.idea/
-.vscode/
-*.swp
+# Allowlist: ignore every file by default, then allow the skill package.
+*
+!*/
 
-# Local environments and caches
-.venv/
-venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.mypy_cache/
+!/.gitignore
+!/LICENSE
+!/README.md
+!/SKILL.md
 
-# Internal research and working files
-backups/
-docs/
-runs/
-CHANGELOG.md
-repomix-output.txt
-*_audit.md
-pishi-sokr.*
-
-# Temporary files
-*.log
-*.tmp
-*.bak
+!/agents/openai.yaml
+!/eval/cases.md
+!/references/examples.md
+!/references/phrases.md
+!/references/research.md
+!/references/structures.md
+!/tests/test_distribution.py
+!/tests/test_skill_contract.py
